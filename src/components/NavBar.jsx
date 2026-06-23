@@ -7,7 +7,7 @@ import { AuthContext } from "../context/AuthContext";
 function NavBar() {
   const navigate = useNavigate();
   const { logout, isAuth, user } = useContext(AuthContext);
-  
+
   return (
     <nav>
       <Link to="/">
@@ -19,7 +19,7 @@ function NavBar() {
 
       {isAuth ? (
         <div>
-          <span>{user} </span>
+          <span>{user.username}</span>
           <button type="button" onClick={logout}>
             Uitloggen
           </button>
